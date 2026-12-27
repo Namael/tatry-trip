@@ -1,6 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tatry-trip",
+  "workers_dev": false,
+  "preview_urls": false,
   "compatibility_date": "2026-05-24",
   "observability": {
     "enabled": true
